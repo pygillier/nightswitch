@@ -289,6 +289,7 @@ class ScheduleTab:
         Args:
             button: Button that was clicked
         """
+        self.logger.debug("Applying new schedule")
         try:
             # Get time values from entries
             dark_time = self._dark_time_entry.get_text()

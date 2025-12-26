@@ -84,13 +84,11 @@ class TrayApplication(Gtk.Application):
         
         # Convert string log level to LogLevel enum
         log_level_str = app_config.log_level.upper()
-        log_level = LogLevel.INFO  # Default
-        
+
         try:
             log_level = LogLevel[log_level_str]
         except KeyError:
-            # Invalid log level in config, use INFO as fallback
-            pass
+            log_level = LogLevel.INFO  # Default
             
         # Initialize logging system
         logging_manager.initialize(

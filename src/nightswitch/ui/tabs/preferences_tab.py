@@ -215,6 +215,8 @@ class PreferencesTab:
                 "log_level": self._log_level_combo.get_active_text(),
                 "debug_mode": self._debug_switch.get_active(),
             }
+
+            self.logger.debug(preferences)
             
             # Call save callback if provided
             if self._save_callback:

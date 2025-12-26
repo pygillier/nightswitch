@@ -4,14 +4,14 @@ build-backend = "hatchling.build"
 
 [project]
 name = "nightswitch"
-version = "0.1.0"
 description = "A PyGTK 3 application for managing night mode (dark/light theme switching) in Linux desktop environments"
 readme = "README.md"
 requires-python = ">=3.13"
 package = false
 license = {text = "MIT"}
+dynamic = ["version"]
 authors = [
-    {name = "Nightswitch Team"},
+    {name = "Pierre-Yves Gillier"},
 ]
 keywords = ["gtk", "theme", "dark-mode", "linux", "desktop", "flatpak"]
 classifiers = [
@@ -50,6 +50,9 @@ nightswitch = "nightswitch.main:main"
 Homepage = "https://github.com/pygillier/nightswitch"
 Repository = "https://github.com/pygillier/nightswitch"
 Issues = "https://github.com/pygillier/nightswitch/issues"
+
+[tool.hatch.version]
+path = "src/nightswitch/__init__.py"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/nightswitch"]

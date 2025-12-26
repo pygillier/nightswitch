@@ -9,9 +9,9 @@ This package provides comprehensive theme switching functionality through multip
 The application uses a plugin system to support different desktop environments.
 """
 
-__version__ = "0.1.0"
-__author__ = "Nightswitch Team"
-__email__ = "team@nightswitch.org"
+__version__ = "0.1.0-alpha"
+__author__ = "Pierre-Yves Gillier"
+__email__ = "github@pygillier.me"
 
 from .main import main
 
